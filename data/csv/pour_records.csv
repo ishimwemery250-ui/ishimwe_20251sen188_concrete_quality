@@ -1,0 +1,6 @@
+pour_id,batch_id,pour_date,structural_element,location_reference,volume_used_m3,supervisor_name
+501,1001,2026-10-05,Foundation,Grid A1-A4,8.2,Jean N.
+502,1002,2026-10-06,Ground floor slab,Block A,5.8,Alice M.
+503,1003,2026-10-08,Columns,Level 1,11.5,Peter K.
+504,1004,2026-10-10,Walkway slab,North wing,5.2,Diane U.
+505,1005,2026-10-12,Beams,Level 2,8.7,Eric B.

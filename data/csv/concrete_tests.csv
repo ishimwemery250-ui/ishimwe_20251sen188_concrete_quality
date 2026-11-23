@@ -1,0 +1,7 @@
+test_id,batch_id,test_type,test_date,test_age_days,measured_strength_mpa,test_status,lab_reference
+9001,1001,Compressive strength,2026-10-12,7,18.4,RECORDED,LAB-001
+9002,1001,Compressive strength,2026-11-02,28,27.1,RECORDED,LAB-002
+9003,1002,Compressive strength,2026-11-03,28,23.8,RECORDED,LAB-003
+9004,1003,Compressive strength,2026-11-05,28,31.6,RECORDED,LAB-004
+9005,1004,Compressive strength,2026-11-07,28,19.2,RECORDED,LAB-005
+9006,1005,Compressive strength,2026-11-09,28,29.7,RECORDED,LAB-006
