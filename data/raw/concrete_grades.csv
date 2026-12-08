@@ -1,0 +1,5 @@
+grade_id,grade_code,minimum_28_day_strength_mpa,description
+1,C20,20,General reinforced concrete applications
+2,C25,25,Common structural concrete
+3,C30,30,Higher-strength structural concrete
+4,C35,35,High-strength structural concrete
