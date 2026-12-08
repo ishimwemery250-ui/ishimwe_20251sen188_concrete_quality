@@ -1,0 +1,16 @@
+SQL Trace evidence - Transaction 2
+PDB: C188_EMERY_CONCRETE_DB
+User: EMERY_ADMIN
+Date: 2026-12-08
+Workload: Procedure-heavy strength-test insertion
+Procedure: ADD_STRENGTH_TEST
+
+The transaction was denied by the protected compound trigger:
+ORA-20039: Unable to add strength test
+ORA-20321: Action denied: test records cannot be changed on weekdays or holidays
+ORA-06512: at EMERY_ADMIN.TR_CONCRETE_TESTS_VALIDATE
+ORA-06512: at EMERY_ADMIN.ADD_STRENGTH_TEST
+
+This denied transaction demonstrates database enforcement after procedure invocation and should appear in the audit log according to the trigger implementation.
+
+Oracle environment did not create a newer raw .trc file for this session, despite DBMS_MONITOR session tracing completing successfully. The Oracle exception is retained as live execution evidence.
