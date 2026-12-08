@@ -1,6 +1,0 @@
-inspection_id,batch_id,inspection_date,inspection_stage,inspection_result,inspector_name,remarks
-7001,1001,2026-10-05,Delivery,PASS,Aline K.,Delivery ticket and slump check recorded
-7002,1002,2026-10-06,Delivery,PASS,Aline K.,Visual inspection completed
-7003,1003,2026-10-08,Delivery,PASS,Patrick R.,Batch documents checked
-7004,1004,2026-10-10,Post-pour,REVIEW,Diane U.,28-day test result below specified grade
-7005,1005,2026-10-12,Delivery,PASS,Patrick R.,Delivery accepted
